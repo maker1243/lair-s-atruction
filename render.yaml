@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: liars-auction
+    env: node
+    buildCommand: npm install
+    startCommand: node server/server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 18
